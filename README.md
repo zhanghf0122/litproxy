@@ -176,46 +176,6 @@ PROXY_USERNAME = 'your_username'
 PROXY_PASSWORD = 'your_password'
 ```
 
-## ❗ 故障排查
-
-### 问题1: 上游代理连接失败
-
-```
-✗ 上游代理连接失败: [Errno 10061] No connection could be made
-```
-
-**解决方案：**
-- 检查 `UPSTREAM_PROXY` 和 `UPSTREAM_PORT` 配置是否正确
-- 确认上游代理服务正在运行
-- 测试网络连通性：`ping <上游代理IP>`
-
-### 问题2: 客户端无法连接
-
-**检查清单：**
-- [ ] 客户端和电脑在同一局域网
-- [ ] 防火墙允许 8888 端口
-- [ ] 客户端代理配置正确（IP 和端口）
-
-### 问题3: 407 认证错误
-
-```
-[CONNECT] 上游代理拒绝: HTTP/1.1 407 Proxy Authentication Required
-```
-
-**解决方案：**
-- 设置 `USE_AUTH = True`
-- 配置正确的用户名和密码
-
-### 问题4: 端口被占用
-
-```
-OSError: [WinError 10048] 通常每个套接字地址只允许使用一次
-```
-
-**解决方案：**
-- 修改 `LOCAL_PORT` 为其他端口（如 8889）
-- 或停止占用该端口的其他程序
-
 ## 🔒 安全建议
 
 ⚠️ **重要安全提示：**
@@ -276,7 +236,7 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 ## 📞 联系方式
 
 - 提交 Issue: [GitHub Issues](https://github.com/yourusername/simple-proxy-v2/issues)
-- 邮件联系: your.email@example.com
+- 邮件联系: 954329171@qq.com
 
 ---
 
